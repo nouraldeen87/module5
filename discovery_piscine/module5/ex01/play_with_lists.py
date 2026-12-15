@@ -6,5 +6,5 @@ modified_list=[]
 for i in Original_list:
     modified_list.append(i+2)
 
-print(Original_list)
-print(modified_list)
+print(f"Original_list: {Original_list}")
+print(f"New list: {modified_list}")
