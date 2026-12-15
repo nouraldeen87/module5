@@ -5,7 +5,7 @@ modified_list=[]
 
 for i in original_list:
     if i>5:
-        modified_list.append(i)
+        modified_list.append(i+2)
 
 
 print(original_list)
